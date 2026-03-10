@@ -1,59 +1,43 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+$readmeContent = @'
+# 🏷️ Katalog Produk Solusindo - UKK 2026
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+![Status](https://img.shields.io/badge/Status-Complete-success?style=for-the-badge&logo=laravel)
+![Author](https://img.shields.io/badge/Author-Rasya%20Aditya-blue?style=for-the-badge&logo=github)
+![UKK](https://img.shields.io/badge/UKK-2026-important?style=for-the-badge&logo=mysql)
 
-## About Laravel
+Proyek ini adalah sistem katalog produk e-commerce sederhana yang dibangun sebagai bagian dari tugas **Ujian Kompetensi Keahlian (UKK) 2026**. Aplikasi ini memungkinkan pengguna untuk melihat, menambah, menghapus produk, serta memberikan komentar pada setiap produk.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## ✨ Fitur Utama
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Aplikasi ini mencakup semua poin yang diminta dalam spesifikasi tugas UKK 2026 PT Indonesia Solusindo:
 
-## Learning Laravel
+### 1. Sistem Autentikasi
+* [x] **Halaman Login & Register:** Menggunakan Laravel Breeze/Breeze-Dark untuk login dan pendaftaran pengguna baru.
+* [x] **Manajemen Sesi:** Hanya pengguna terautentikasi (auth) yang dapat melakukan operasi data.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### 2. Manajemen Produk (CRUD)
+* [x] **Tampil Data:** Menampilkan daftar foto produk, nama, harga, dan deskripsi dalam kartu modern.
+* [x] **Tambah Data:** Pengguna dapat mengupload foto produk, memberikan nama, harga, dan deskripsi barang.
+* [x] **Hapus Data:** Fitur untuk menghapus produk dari katalog.
+* [x] **Edit Foto Produk:** (Bonus) Pengguna dapat mengubah data dan foto produk tanpa menghapusnya.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 3. Interaksi Pengguna
+* [x] **Komentar:** Kolom ulasan atau komentar di setiap produk agar pembeli bisa berinteraksi.
 
-## Laravel Sponsors
+### 4. Database & Dokumentasi
+* [x] **Relasi Database:** Menggunakan MySQL dengan relasi yang benar antara User, Produk, dan Komentar.
+* [x] **Upload GitHub:** Seluruh kode proyek ini terdokumentasi dan terunggah ke GitHub.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## 📸 Tangkapan Layar (Screenshots)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Berikut adalah tampilan nyata aplikasi Katalog Produk Solusindo:
 
-## Contributing
+### Dashboard Utama
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Dashboard bersih yang menampilkan produk, deskripsi, harga, dan area komentar modern.
 
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<img width="1910" height="1079" alt="Screenshot Dashboard Utama" src="
